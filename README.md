@@ -147,7 +147,7 @@ python main.py
 - **Data Export**: Export filtered results to TXT files
 - **Real-time Search**: Instant filtering with debounced search
 
-### 📊 **Advanced Analytics Dashboard**
+### **Advanced Analytics Dashboard**
 - **Real-time Statistics**: Live calculation of key metrics
 - **Interactive Charts**: Pie charts and bar graphs for data visualization
 - **Performance Metrics**:
@@ -166,30 +166,19 @@ python main.py
 - **Winner Calculation**: Automatic winner determination from scores
 - **Data Integrity**: Comprehensive validation and error handling
 
-### ⌨️ **Keyboard Shortcuts**
-- `F1`: Help & Shortcuts
-- `F5`: Refresh all data
-- `Ctrl+N`: Add Game tab
-- `Ctrl+L`: Games List tab
-- `Ctrl+A`: Analytics tab
-- `Ctrl+R`: Refresh
-- `Ctrl+S`: Save game (in form)
-- `Ctrl+Q`: Quit application
-- `Delete`: Remove selected game
-- `Enter`: Edit selected game
 
-### 🏆 **Sport-Specific Intelligence**
+### **Sport-Specific Intelligence**
 - **Soccer**: Validates low scores (0-15 range) like "2-1"
 - **Basketball**: Validates high scores (50-200 range) like "105-98"
 - **Extensible**: Easy to add new sports with custom validation rules
 
-### 🔐 **Secure Admin Authentication**
+### **Secure Admin Authentication**
 - **Password Hashing**: bcrypt-based secure password storage
 - **User Registration**: Create multiple admin accounts
 - **Session Management**: Login tracking and security
 - **Input Validation**: Strong password and username requirements
 
-### ✅ **Advanced Validation System**
+### **Advanced Validation System**
 - **Real-time Validation**: Instant feedback as you type
 - **Comprehensive Rules**: Team names, scores, dates, duplicates
 - **Business Logic**: League-sport compatibility, game uniqueness
@@ -204,9 +193,9 @@ python main.py
 - **Leagues**: Character validation, sport compatibility warnings
 - **Duplicates**: Prevent identical games, cross-reference existing data
 
-## 🎯 Usage
+## Usage
 
-### 🏗️ **Getting Started**
+### **Getting Started**
 1. **Launch Application**:
    ```bash
    python main.py
@@ -214,14 +203,14 @@ python main.py
 
 2. **First Run**: Database and tables are created automatically
 
-### ⚽ **Adding Games**
+### **Adding Games**
 - **Manual Entry**: Fill out the form in the "Add Game" tab
 - **Quick Templates**: Use pre-built templates for common game types
 - **Recent Teams**: Quickly select from previously used teams
 - **Auto-Complete**: Smart suggestions as you type team/league names
 - **Keyboard**: `Ctrl+S` to save, `Ctrl+R` to clear form
 
-### 📋 **Managing Games**
+### **Managing Games**
 - **Real-time Search**: Type in search bar for instant filtering
 - **Advanced Filters**: Filter by sport and league
 - **Multiple Sorting**: Click headers or use dropdown to sort
@@ -230,19 +219,19 @@ python main.py
 - **Keyboard Navigation**: Use arrow keys, Enter, Delete
 
 
-### 📊 **Analytics Dashboard**
+### **Analytics Dashboard**
 - **Live Statistics**: Automatic calculation of key metrics
 - **Interactive Charts**: Pie charts and bar graphs
 - **Performance Metrics**: Games count, win rates, team activity
 - **Monthly Trends**: Visual representation of game frequency
 - **Real-time Updates**: Automatically refreshes with new data
 
-### 📄 **Data Export**
+### **Data Export**
 - **TXT Export**: Export filtered games to readable text files
 - **Formatted Output**: Well-structured game information
 - **Summary Information**: Export metadata and statistics
 
-### 📊 **Analytics Dashboard**
+### **Analytics Dashboard**
 - **Live Statistics**: Automatically updates with new data
 - **Visual Charts**: Pie charts for sports distribution, bar charts for trends
 - **Performance Metrics**: Track team counts, win rates, activity levels
